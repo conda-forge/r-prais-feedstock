@@ -3,7 +3,7 @@
 
 package:
   name: r-prais
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d16e040963293a8315bee6071db6041a1c74a52268a3f5902f7cfcdb10a73f8f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
